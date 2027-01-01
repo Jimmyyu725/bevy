@@ -1,0 +1,5 @@
+# This workspace also runs without Bevy. Keep the simulation independent of wall time.
+check-private-items = true
+disallowed-methods = [
+    { path = "std::time::SystemTime::now", reason = "Take simulation time from the host." },
+]

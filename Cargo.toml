@@ -4,7 +4,7 @@ version = "0.20.0-dev"
 edition = "2024"
 categories = ["game-engines", "graphics", "gui", "rendering"]
 description = "A refreshingly simple data-driven game engine and app framework"
-exclude = ["assets/", "tools/", ".github/", "crates/", "examples/wasm/assets/"]
+exclude = ["assets/", "tools/", ".github/", "crates/", "farlamp/", "examples/wasm/assets/"]
 homepage = "https://bevy.org"
 keywords = ["game", "engine", "gamedev", "graphics", "bevy"]
 license = "MIT OR Apache-2.0"
@@ -45,6 +45,7 @@ members = [
   "errors",
 ]
 exclude = [
+  "farlamp",
   # Integration tests are not part of the workspace
   "tests-integration",
   # Fuzz testing crates

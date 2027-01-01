@@ -1,3 +1,6 @@
+> **[Farlamp Engine · 远灯引擎](farlamp/README.md)** — 这是个人维护的 Bevy 整合分支，不是 Bevy 官方发行版。
+> [轨道飞掠示例](farlamp/crates/bevy/examples/flyby.rs) · [接入说明](farlamp/README.md#接入游戏) · [上游 Bevy](https://github.com/bevyengine/bevy)
+
 # [![Bevy](https://bevy.org/assets/bevy_logo_light_dark_and_dimmed.svg)](https://bevy.org)
 
 [![License](https://img.shields.io/badge/license-MIT%2FApache-blue.svg)](https://github.com/bevyengine/bevy#license)
